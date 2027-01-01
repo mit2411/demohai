@@ -1,0 +1,6 @@
+{
+  "name": "Vespera House",
+  "description": "Coastal architectural boutique hotel, mineral thermal bathhouse, and private suites in Santa Barbara, California.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
