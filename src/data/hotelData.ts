@@ -1,3 +1,10 @@
+import heroPavilionImg from '../assets/images/hero_vespera_pavilion_1798789495010.jpg';
+import courtyardStudioImg from '../assets/images/room_courtyard_studio_1798789495187.jpg';
+import oceanLoftImg from '../assets/images/room_ocean_loft_1798789495226.jpg';
+import canopyVillaImg from '../assets/images/room_canopy_villa_1798789495796.jpg';
+import thermalSpaImg from '../assets/images/amenity_thermal_spa_1798789496367.jpg';
+import coastalDiningImg from '../assets/images/amenity_coastal_dining_1798789495815.jpg';
+
 export interface RoomCategory {
   id: string;
   name: string;
@@ -64,9 +71,9 @@ export const HOTEL_INFO = {
     lat: 34.4133,
     lng: -119.6855,
   },
-  heroImage: '/src/assets/images/hero_vespera_pavilion_1798789495010.jpg',
-  thermalImage: '/src/assets/images/amenity_thermal_spa_1798789496367.jpg',
-  diningImage: '/src/assets/images/amenity_coastal_dining_1798789495815.jpg',
+  heroImage: heroPavilionImg,
+  thermalImage: thermalSpaImg,
+  diningImage: coastalDiningImg,
 };
 
 export const ROOM_CATEGORIES: RoomCategory[] = [
@@ -82,7 +89,7 @@ export const ROOM_CATEGORIES: RoomCategory[] = [
     bedConfig: '1 California King Bed',
     maxGuests: 2,
     viewOrientation: 'Olive Courtyard & Fountain',
-    image: '/src/assets/images/room_courtyard_studio_1798789495187.jpg',
+    image: courtyardStudioImg,
     imageAlt: 'Courtyard Studio suite with oak bed, Belgian linen, and open doors to an olive courtyard',
     amenities: [
       'Private landscaped patio with café table',
@@ -106,7 +113,7 @@ export const ROOM_CATEGORIES: RoomCategory[] = [
     bedConfig: '1 King Bed + Lounge Daybed',
     maxGuests: 3,
     viewOrientation: 'Unobstructed Pacific Horizon',
-    image: '/src/assets/images/room_ocean_loft_1798789495226.jpg',
+    image: oceanLoftImg,
     imageAlt: 'Coastal Terrace Loft living area with travertine coffee table and ocean-view balcony',
     amenities: [
       '180-degree Pacific Ocean wraparound terrace',
@@ -130,7 +137,7 @@ export const ROOM_CATEGORIES: RoomCategory[] = [
     bedConfig: '1 King Bed',
     maxGuests: 2,
     viewOrientation: 'Coastal Ridge & Cypress Grove',
-    image: '/src/assets/images/room_canopy_villa_1798789495796.jpg',
+    image: canopyVillaImg,
     imageAlt: 'Canopy Bath Villa with vaulted timber beams and carved stone soaking tub behind fluted glass',
     amenities: [
       'Monolithic hand-carved travertine soaking tub',
@@ -154,7 +161,7 @@ export const ROOM_CATEGORIES: RoomCategory[] = [
     bedConfig: '2 King Bedrooms',
     maxGuests: 4,
     viewOrientation: 'Panoramic Coastline & Channel Islands',
-    image: '/src/assets/images/hero_vespera_pavilion_1798789495010.jpg',
+    image: heroPavilionImg,
     imageAlt: 'The Cliffside Residence colonnade and infinity reflecting pool overlooking the ocean at sunset',
     amenities: [
       'Heated saltwater plunge pool & sun loungers',
@@ -296,7 +303,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     title: 'West Colonnade & Reflecting Pool',
     category: 'Architecture',
     caption: 'Travertine arches framing the Pacific horizon at dusk.',
-    image: '/src/assets/images/hero_vespera_pavilion_1798789495010.jpg',
+    image: heroPavilionImg,
     alt: 'Travertine arches and reflecting pool at Vespera House overlooking the ocean at sunset',
     spanClass: 'md:col-span-2',
   },
@@ -305,7 +312,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     title: 'The Thermal Mineral Bathhouse',
     category: 'Wellness & Dining',
     caption: 'Skylit basalt mineral pool flanked by hand-dressed limestone piers.',
-    image: '/src/assets/images/amenity_thermal_spa_1798789496367.jpg',
+    image: thermalSpaImg,
     alt: 'Indoor-outdoor thermal mineral bathhouse pool with rising steam and limestone columns',
     spanClass: 'md:col-span-1',
   },
@@ -314,7 +321,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     title: 'Coastal Terrace Loft',
     category: 'Suites',
     caption: 'Retractable bronze glass doors opening to sea air and olive planters.',
-    image: '/src/assets/images/room_ocean_loft_1798789495226.jpg',
+    image: oceanLoftImg,
     alt: 'Ocean-view suite living room opening onto a coastal terrace',
     spanClass: 'md:col-span-1',
   },
@@ -323,7 +330,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     title: 'Canopy Bath Salon',
     category: 'Suites',
     caption: 'Fluted architectural glass separating the soaking salon and timber bedroom.',
-    image: '/src/assets/images/room_canopy_villa_1798789495796.jpg',
+    image: canopyVillaImg,
     alt: 'Timber-beamed hotel villa bedroom and carved stone soaking tub',
     spanClass: 'md:col-span-1',
   },
@@ -332,7 +339,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     title: 'Courtyard Studio & Olive Grove',
     category: 'Suites',
     caption: 'Morning light across Belgian linen and a private olive garden.',
-    image: '/src/assets/images/room_courtyard_studio_1798789495187.jpg',
+    image: courtyardStudioImg,
     alt: 'Courtyard Studio bedroom opening to a sunny olive tree garden patio',
     spanClass: 'md:col-span-1',
   },
@@ -341,7 +348,7 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = [
     title: 'Solis Hearth Evening Service',
     category: 'Wellness & Dining',
     caption: 'Candlelit coastal dining under woven pendant lights and stone arches.',
-    image: '/src/assets/images/amenity_coastal_dining_1798789495815.jpg',
+    image: coastalDiningImg,
     alt: 'Boutique hotel dining terrace at twilight with oak tables and warm pendant lighting',
     spanClass: 'md:col-span-2',
   },

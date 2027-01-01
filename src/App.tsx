@@ -29,6 +29,7 @@ import { RoomDetailModal } from './components/RoomDetailModal';
 import { GalleryLightbox } from './components/GalleryLightbox';
 import { LocationMapSection } from './components/LocationMapSection';
 import { BookingEnquirySection } from './components/BookingEnquirySection';
+import { ErrorBoundary } from './components/ErrorBoundary';
 
 function addDaysISO(baseDate: Date, days: number): string {
   const copy = new Date(baseDate);
@@ -737,7 +738,20 @@ export default function App() {
         </section>
 
         {/* 8. Google Maps Location & Nearby Attractions */}
-        <LocationMapSection />
+        <ErrorBoundary
+          fallback={
+            <section id="location" className="py-20 bg-white border-t border-[#DCE2E6]">
+              <div className="max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-3">
+                <h2 className="font-serif text-3xl font-semibold text-[#11181C]">
+                  {HOTEL_INFO.brandName} · {HOTEL_INFO.locationLabel}
+                </h2>
+                <p className="text-sm text-[#465359]">{HOTEL_INFO.address}</p>
+              </div>
+            </section>
+          }
+        >
+          <LocationMapSection />
+        </ErrorBoundary>
 
         {/* 9. Frequently Asked Questions */}
         <section id="faq" className="py-20 lg:py-24 bg-white border-t border-[#DCE2E6]">
